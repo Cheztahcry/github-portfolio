@@ -3,75 +3,187 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .bg-custom-light {
+            background-color: #f0f4f8;
+        }
+        .text-custom-primary {
+            color: #2c3e50;
+        }
+        .link-custom {
+            color: #34495e;
+        }
+        .link-custom:hover {
+            color: #1a252f;
+        }
+    </style>
 </head>
-<body>
-    <div class="container-fluid px-0">
-        <div class = "bg-primary p-4">
-            <div class="row">
-                <div class="col-sm-2 col-lg-8">
-                    <div><img src="assets/logo.png" class = "img-fluid"></div>
-                </div>
-                <div class="col">
-                    <div class="btn-group mt-5">
-                        <a href="#" class="btn btn-info btn-lg">Home</a>
-                        <a href="#" class="btn btn-info btn-lg">About</a>
-                        <a href="#" class="btn btn-info btn-lg ">Other Information</a>
-                        <a href="#" class="btn btn-info btn-lg">Projects</a>
-                        
-                        
-                    </div>
-                </div>
-                
+<body class="d-flex flex-column min-vh-100">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="assets/logo.png" alt="Logo" style="height: 75px; width: auto;">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
             </div>
+        </div>
+    </nav>
+
+    <header class="bg-custom-light text-center py-5">
+        <div class="container py-4">
+            <h1 class="display-4 text-custom-primary fw-bold">Hi, I'm Chester Carey Rojo</h1>
+            <p class="lead text-secondary">Specializing in Software Development.</p>
+        </div>
+    </header>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 text-custom-primary">About Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <p class="text-secondary">I am passionate about building functional and responsive web applications. I prefer and have more experience in the backend side of development, focusing on creating clean, efficient, and scalable code while continually expanding my technical skills. However, I am flexible and readily adapt to frontend demands whenever necessary to ensure a project's success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="bg-custom-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 text-custom-primary">Projects</h2>
             
-        </div>
-    </div>
-    <section class="hero">
-
-    </section>
-    <section class="about">
-        <div class="row">
-                <div class="col">
-                    <h2 class="h2 text-center">About</h2>
-                </div>
-        </div>
-
-    </section>
-    <section class="other-info">
-        <div class="container">
-            <div class="row">
-                    <h2 class="h2 text-center">Other Informations</h2>
-                    <section class="front-end">
-
-                    </section>
-                    <section class="backend">
-                        
-                    </section>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="projects" href = "#projects">
-        <div class="container">
-            <div class="row">
-                <div class="col">
-                    <h2 class="h2 text-center">Projects</h2>
-                </div>
-                <div class="btn-group">
-                        
+            <h3 class="mb-4 border-bottom pb-2 text-custom-primary">Web Development</h3>
+            <div class="row mb-5">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Turispots</h5>
+                            <p class="card-text text-secondary">A travel-focused platform designed to help users discover, plan, and seamlessly explore local destinations and attractions.</p>
+                            <p class="card-text mb-1"><strong>Frontend : HTML/CSS/JS</strong></p>
+                            <p class="card-text"><strong>Backend : </strong> N/A</p>
+                        </div>
                     </div>
-                <div class="col">
-
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Rent House Subdivision</h5>
+                            <p class="card-text text-secondary">A property management system built to streamline rental listings, track tenant contracts, and manage housing unit availability.</p>
+                            <p class="card-text mb-1"><strong>Frontend : </strong> HTML/CSS/JS</p>
+                            <p class="card-text"><strong>Backend : </strong>PHP</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Lost And Found</h5>
+                            <p class="card-text text-secondary">A community reporting application allowing users to securely post missing items, search matches, and connect safely to retrieve lost belongings.</p>
+                            <p class="card-text mb-1"><strong>Frontend : </strong> HTML/CSS/JS</p>
+                            <p class="card-text"><strong>Backend : </strong>PHP</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Smoke Game Store</h5>
+                            <p class="card-text text-secondary">An e-commerce storefront for video games featuring item catalogs, dynamic shopping carts, and a structured backend library dashboard.</p>
+                            <p class="card-text mb-1"><strong>Frontend : </strong>HTML/CSS/JS</p>
+                            <p class="card-text"><strong>Backend : </strong>Python/Flask</p>
+                        </div>
+                    </div>
                 </div>
             </div>
+
+            <h3 class="mb-4 border-bottom pb-2 text-custom-primary">Applications</h3>
+            <div class="row mb-5">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Bank System</h5>
+                            <p class="card-text text-secondary">A secure banking simulator managing user accounts, enforcing transaction safety rules, and processing deposits, withdrawals, and balance histories.</p>
+                            <p class="card-text mb-1"><strong>Frontend : </strong>C++</p>
+                            <p class="card-text"><strong>Backend : </strong>N/A</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="mb-4 border-bottom pb-2 text-custom-primary">Game Development</h3>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Tower Defense</h5>
+                            <p class="card-text text-secondary">A strategy game where players must build, position, and upgrade defensive structures to protect a specific objective from increasingly difficult waves of enemies.</p>
+                            <p class="card-text mb-1"><strong>Game Engine: </strong> Pygame</p>
+                            <p class="card-text mb-1"><strong>Language : </strong>Python</p>
+                            <p class="card-text"><strong>Status : </strong>Completed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Floppy Bird (Clone)</h5>
+                            <p class="card-text text-secondary">A side-scrolling arcade recreation tracking player scores, high-score memory retention, dynamic obstacle generation, and fine-tuned physics parameters.</p>
+                            <p class="card-text mb-1"><strong>Game Engine : </strong> Godot</p>
+                            <p class="card-text mb-1"><strong>Language : </strong>GDScript</p>
+                            <p class="card-text"><strong>Status : </strong>Completed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Untitled: Zelda Like Game</h5>
+                            <p class="card-text text-secondary">An action-adventure framework featuring tile-based map rendering, top-down collision tracking, basic inventory systems, and character animations.</p>
+                            <p class="card-text mb-1"><strong>Game Engine : </strong> Godot</p>
+                            <p class="card-text mb-1"><strong>Language : </strong>GDScript</p>
+                            <p class="card-text"><strong>Status : </strong>In Progress</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title text-custom-primary fw-bold">Untitled: Survival Game</h5>
+                            <p class="card-text text-secondary">An atmospheric sandbox template processing resource harvesting routines, dynamic structural placement data, and active threat entity mechanics.</p>
+                            <p class="card-text mb-1"><strong>Game Engine : </strong>Godot</p>
+                            <p class="card-text mb-1"><strong>Language : </strong>GDScript</p>
+                            <p class="card-text"><strong>Status : </strong>In Progress</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
-        
     </section>
-    
-    
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <section id="contact" class="py-5 text-center">
+        <div class="container">
+            <h2 class="mb-4 text-custom-primary">Get In Touch</h2>
+            <p class="text-secondary">Email: <a href="mailto:chtrcryrj@gmail.com" class="link-custom fw-bold text-decoration-none">chtrcryrj@gmail.com</a></p>
+            <p class="text-secondary">GitHub: <a href="https://github.com/Cheztahcry" target="_blank" class="link-custom fw-bold text-decoration-none">github.com/Cheztahcry</a></p>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 My Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
